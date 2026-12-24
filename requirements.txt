@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+
+# 可选：只有使用 --pdf-dir 才需要以下依赖，并需再执行 `playwright install chromium`。
+# playwright>=1.40
